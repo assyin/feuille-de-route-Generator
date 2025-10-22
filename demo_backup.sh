@@ -1,0 +1,50 @@
+#!/bin/bash
+
+echo "═══════════════════════════════════════════════════════════════════════"
+echo "  📦 DÉMONSTRATION DU SYSTÈME DE BACKUP"
+echo "═══════════════════════════════════════════════════════════════════════"
+echo ""
+
+echo "1️⃣  LISTER LES BACKUPS DISPONIBLES"
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+python3 backup_manager.py list
+echo ""
+read -p "Appuyez sur Entrée pour continuer..."
+echo ""
+
+echo "2️⃣  AFFICHER LES DÉTAILS DU BACKUP 'version_corrigee'"
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+python3 backup_manager.py show 2
+echo ""
+read -p "Appuyez sur Entrée pour continuer..."
+echo ""
+
+echo "3️⃣  EXEMPLES DE COMMANDES DISPONIBLES"
+echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+echo ""
+echo "📝 Pour créer un nouveau backup:"
+echo "   python3 backup_manager.py create \"mon_backup\" \"Description\""
+echo ""
+echo "🔄 Pour restaurer un backup:"
+echo "   python3 backup_manager.py restore 1"
+echo "   python3 backup_manager.py restore version_corrigee"
+echo ""
+echo "📋 Pour lister tous les backups:"
+echo "   python3 backup_manager.py list"
+echo ""
+echo "🔍 Pour voir les détails d'un backup:"
+echo "   python3 backup_manager.py show 1"
+echo "   python3 backup_manager.py show version_corrigee"
+echo ""
+echo "🗑️  Pour supprimer un backup:"
+echo "   python3 backup_manager.py delete 1"
+echo "   python3 backup_manager.py delete ancien_backup"
+echo ""
+
+echo "═══════════════════════════════════════════════════════════════════════"
+echo "  ✅ DÉMONSTRATION TERMINÉE"
+echo "═══════════════════════════════════════════════════════════════════════"
+echo ""
+echo "📖 Consultez GUIDE_BACKUP.md pour plus d'informations"
+echo ""
+

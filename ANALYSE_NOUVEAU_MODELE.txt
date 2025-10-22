@@ -1,0 +1,78 @@
+═══════════════════════════════════════════════════════════════════════
+   📋 ANALYSE DU NOUVEAU MODÈLE - ABDELMOUMEN.xls
+═══════════════════════════════════════════════════════════════════════
+
+## 📊 STRUCTURE IDENTIFIÉE
+
+**Fichier source:** /home/assyin/Feuille-de-Route-Generateur/__pycache__/ABDELMOUMEN.xls
+**Format:** Excel 97-2003 (.xls)
+**Converti en:** ABDELMOUMEN_MODELE.xlsx
+
+### Feuilles:
+1. "Feuille de route abdelmoumen" (100 lignes × 49 colonnes)
+2. "Fourgons" (25 lignes × 1 colonne)
+
+### Structure des en-têtes:
+
+**Ligne 2:** Date et Véhicule
+- G2 = "Date"
+- J2 = "28/07/2020" (exemple)
+- W2 = "Véhicule"
+
+**Ligne 4:** Circuit et détails
+- A4 = "TF_002V1"
+- G4 = "Circuit"
+- J4 = "ABDELMOUMEN"
+- W4 = "CPT"
+- Z4 = "Bouskoura"
+
+**Ligne 6:** En-têtes de colonnes principales
+- A6 = "Code"
+- C6 = "Nom"
+- P6 = "Caisse" (colonne 16)
+- Q6 = "GAB" (colonne 17)
+- R6 = "BBM" (colonne 18)
+- T6 = "PM" (colonne 20)
+- V6 = "BBE" (colonne 22)
+- X6 = "CHQ" (colonne 24)
+- Z6 = "Numéros de sacs"
+
+**Ligne 7:** Sous-en-têtes A/C (Appel/Collecte)
+- R7 = "A" (BBM Appel)
+- S7 = "C" (BBM Collecte)
+- T7 = "A" (PM Appel)
+- U7 = "C" (PM Collecte)
+- V7 = "A" (BBE Appel)
+- W7 = "C" (BBE Collecte)
+- X7 = "A" (CHQ Appel)
+- Y7 = "C" (CHQ Collecte)
+
+**Ligne 8+:** Données (commence à ligne 8)
+
+## 🔍 DIFFÉRENCES AVEC LE MODÈLE ACTUEL
+
+Modèle actuel (Models excel/Abdelmoumen.xlsx):
+- ❌ 1000 lignes × 53 colonnes
+- ❌ 500 cellules fusionnées
+- ❌ Feuille "Model vide"
+
+Nouveau modèle (ABDELMOUMEN.xls):
+- ✅ 100 lignes × 49 colonnes
+- ✅ 0 cellules fusionnées (!!)
+- ✅ Feuille "Feuille de route abdelmoumen"
+- ✅ Structure plus simple et claire
+
+## ⚠️  CONSÉQUENCES
+
+Le nouveau modèle a:
+1. **Pas de cellules fusionnées** - Plus simple à gérer
+2. **Moins de colonnes** (49 vs 53) - Vérifier le mapping
+3. **Structure différente** - Les positions peuvent avoir changé
+
+## 🎯 PROCHAINES ÉTAPES
+
+1. Analyser la position exacte de chaque colonne dans le nouveau modèle
+2. Comparer avec le mapping actuel dans excel_generator.py
+3. Adapter le code pour utiliser les bonnes positions
+4. Tester la génération avec le nouveau modèle
+

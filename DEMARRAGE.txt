@@ -1,0 +1,56 @@
+═══════════════════════════════════════════════════════════════════════
+   GÉNÉRATEUR DE FEUILLES DE ROUTE - GUIDE DE DÉMARRAGE RAPIDE
+═══════════════════════════════════════════════════════════════════════
+
+✅ APPLICATION DÉMARRÉE SUR LE PORT 8502
+
+🌐 ACCÈS
+═══════════════════════════════════════════════════════════════════════
+
+Ouvrez votre navigateur à :
+
+    http://localhost:8502
+
+(Le port 8502 est utilisé pour éviter le conflit avec l'autre app)
+
+
+🚀 COMMANDES POUR DÉMARRER
+═══════════════════════════════════════════════════════════════════════
+
+    streamlit run app.py --server.port=8502
+
+ou simplement :
+
+    ./start.sh
+
+
+📝 UTILISATION
+═══════════════════════════════════════════════════════════════════════
+
+1. Téléchargez vos fichiers (DATA + Template)
+2. Sélectionnez la date
+3. Choisissez le mode (unique ou multiple)
+4. Générez
+5. Téléchargez vos feuilles !
+
+
+📚 DOCUMENTATION
+═══════════════════════════════════════════════════════════════════════
+
+- README.md              : Doc complète
+- GUIDE_RAPIDE.md       : Démarrage rapide  
+- EXEMPLE_UTILISATION.md : 7 exemples
+
+
+📊 EXEMPLES
+═══════════════════════════════════════════════════════════════════════
+
+Fichiers de test dans output/ :
+  • test_ABDELMOUMEN.xlsx (35 opérations)
+  • test_AIN CHOCK.xlsx (9 opérations)
+  • test_AIN CHOK.xlsx (44 opérations)
+
+
+═══════════════════════════════════════════════════════════════════════
+                    Bonne utilisation ! 🎉
+═══════════════════════════════════════════════════════════════════════
